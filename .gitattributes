@@ -1,4 +1,8 @@
-* text=auto
+# Default: LF
+* text=auto eol=lf
+
+# Windows formats need CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
 
 shell/** linguist-language=Shell
-*.sh text eol=lf
